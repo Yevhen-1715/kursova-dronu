@@ -1,0 +1,44 @@
+{"t": 2.2, "node": "mission_manager", "event": "mission", "text": "Автопілот, сервіси, карта і TF доступні"}
+{"t": 2.2, "node": "mission_manager", "event": "mission", "text": "Стан: PREARM_CHECK"}
+{"t": 2.4650000000000003, "node": "mission_manager", "event": "mission", "text": "PREARM_CHECK: відмова (Vehicle is Not Armable), повтор"}
+{"t": 4.503, "node": "mission_manager", "event": "mission", "text": "PREARM_CHECK: відмова (Vehicle is Not Armable), повтор"}
+{"t": 6.602, "node": "mission_manager", "event": "mission", "text": "PREARM_CHECK: відмова (Vehicle is Not Armable), повтор"}
+{"t": 8.602, "node": "mission_manager", "event": "mission", "text": "PREARM_CHECK: відмова (Vehicle is Not Armable), повтор"}
+{"t": 10.603000000000002, "node": "mission_manager", "event": "mission", "text": "PREARM_CHECK: відмова (Vehicle is Not Armable), повтор"}
+{"t": 12.700000000000001, "node": "mission_manager", "event": "mission", "text": "Початкове положення: x=9.000, y=1.500"}
+{"t": 12.700000000000001, "node": "mission_manager", "event": "mission", "text": "Стан: SETTING_GUIDED"}
+{"t": 12.9, "node": "mission_manager", "event": "mission", "text": "Стан: ARMING"}
+{"t": 13.100000000000001, "node": "mission_manager", "event": "mission", "text": "Стан: TAKING_OFF"}
+{"t": 18.400000000000002, "node": "mission_manager", "event": "mission", "text": "Задану висоту набрано"}
+{"t": 18.400000000000002, "node": "mission_manager", "event": "mission", "text": "Стан: NAVIGATING"}
+{"t": 18.506, "node": "planner", "event": "plan_ready", "text": "Шлях побудовано (new_goal): 5.39 м, 168.4 мс, розгорнуто 119 клітин"}
+{"t": 20.400000000000002, "node": "planner", "event": "path_blocked", "text": "Шлях заблоковано біля x=7.07, y=0.98; до місця 1.35 м", "x": 7.073532873311578, "y": 0.9819068030683997}
+{"t": 20.0, "node": "obstacle_spawner", "event": "obstacle_spawned", "text": "Перешкоду dynamic_box створено: x=6.4, y=0.8", "x": 6.4, "y": 0.8}
+{"t": 21.900000000000002, "node": "planner", "event": "plan_ready", "text": "Шлях побудовано (blocked): 4.74 м, 114.6 мс, розгорнуто 445 клітин"}
+{"t": 30.8, "node": "mission_manager", "event": "mission", "text": "Точку 1 досягнуто, відхилення 0.192 м"}
+{"t": 30.8, "node": "mission_manager", "event": "mission", "text": "Стан: HOLDING"}
+{"t": 33.800000000000004, "node": "mission_manager", "event": "mission", "text": "Точка 1: похибка після зупинки 0.081 м"}
+{"t": 33.800000000000004, "node": "mission_manager", "event": "mission", "text": "Стан: NAVIGATING"}
+{"t": 33.907000000000004, "node": "planner", "event": "plan_ready", "text": "Шлях побудовано (new_goal): 2.94 м, 95.1 мс, розгорнуто 55 клітин"}
+{"t": 39.7, "node": "mission_manager", "event": "mission", "text": "Точку 2 досягнуто, відхилення 0.194 м"}
+{"t": 39.7, "node": "mission_manager", "event": "mission", "text": "Стан: HOLDING"}
+{"t": 42.7, "node": "mission_manager", "event": "mission", "text": "Точка 2: похибка після зупинки 0.085 м"}
+{"t": 42.7, "node": "mission_manager", "event": "mission", "text": "Стан: NAVIGATING"}
+{"t": 42.781000000000006, "node": "planner", "event": "plan_ready", "text": "Шлях побудовано (new_goal): 1.42 м, 63.5 мс, розгорнуто 151 клітин"}
+{"t": 47.0, "node": "mission_manager", "event": "mission", "text": "Точку 3 досягнуто, відхилення 0.192 м"}
+{"t": 47.0, "node": "mission_manager", "event": "mission", "text": "Стан: HOLDING"}
+{"t": 50.0, "node": "mission_manager", "event": "mission", "text": "Точка 3: похибка після зупинки 0.071 м"}
+{"t": 50.0, "node": "mission_manager", "event": "mission", "text": "Стан: NAVIGATING"}
+{"t": 50.087, "node": "planner", "event": "plan_ready", "text": "Шлях побудовано (new_goal): 2.55 м, 142.7 мс, розгорнуто 48 клітин"}
+{"t": 55.5, "node": "mission_manager", "event": "mission", "text": "Точку 4 досягнуто, відхилення 0.188 м"}
+{"t": 55.5, "node": "mission_manager", "event": "mission", "text": "Стан: HOLDING"}
+{"t": 58.50000000000001, "node": "mission_manager", "event": "mission", "text": "Точка 4: похибка після зупинки 0.072 м"}
+{"t": 58.50000000000001, "node": "mission_manager", "event": "mission", "text": "Стан: NAVIGATING"}
+{"t": 58.595000000000006, "node": "planner", "event": "plan_ready", "text": "Шлях побудовано (new_goal): 2.08 м, 108.1 мс, розгорнуто 38 клітин"}
+{"t": 63.50000000000001, "node": "mission_manager", "event": "mission", "text": "Точку 5 досягнуто, відхилення 0.193 м"}
+{"t": 63.50000000000001, "node": "mission_manager", "event": "mission", "text": "Стан: HOLDING"}
+{"t": 66.601, "node": "mission_manager", "event": "mission", "text": "Точка 5: похибка після зупинки 0.078 м"}
+{"t": 66.601, "node": "mission_manager", "event": "mission", "text": "Стан: LANDING"}
+{"t": 66.8, "node": "mission_manager", "event": "mission", "text": "Стан: WAITING_FOR_LANDING"}
+{"t": 73.2, "node": "mission_manager", "event": "mission", "text": "Посадку завершено, двигуни вимкнено"}
+{"t": 73.2, "node": "mission_manager", "event": "mission", "text": "Стан: FINISHED"}

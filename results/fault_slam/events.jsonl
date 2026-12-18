@@ -1,0 +1,24 @@
+{"t": 2.0, "node": "mission_manager", "event": "mission", "text": "Автопілот, сервіси, карта і TF доступні"}
+{"t": 2.0, "node": "mission_manager", "event": "mission", "text": "Стан: PREARM_CHECK"}
+{"t": 2.2710000000000004, "node": "mission_manager", "event": "mission", "text": "PREARM_CHECK: відмова (Vehicle is Not Armable), повтор"}
+{"t": 4.301, "node": "mission_manager", "event": "mission", "text": "PREARM_CHECK: відмова (Vehicle is Not Armable), повтор"}
+{"t": 6.3020000000000005, "node": "mission_manager", "event": "mission", "text": "PREARM_CHECK: відмова (Vehicle is Not Armable), повтор"}
+{"t": 8.302000000000001, "node": "mission_manager", "event": "mission", "text": "PREARM_CHECK: відмова (Vehicle is Not Armable), повтор"}
+{"t": 10.302000000000001, "node": "mission_manager", "event": "mission", "text": "PREARM_CHECK: відмова (Vehicle is Not Armable), повтор"}
+{"t": 12.4, "node": "mission_manager", "event": "mission", "text": "Початкове положення: x=9.000, y=1.500"}
+{"t": 12.4, "node": "mission_manager", "event": "mission", "text": "Стан: SETTING_GUIDED"}
+{"t": 12.600000000000001, "node": "mission_manager", "event": "mission", "text": "Стан: ARMING"}
+{"t": 12.8, "node": "mission_manager", "event": "mission", "text": "Стан: TAKING_OFF"}
+{"t": 18.1, "node": "mission_manager", "event": "mission", "text": "Задану висоту набрано"}
+{"t": 18.1, "node": "mission_manager", "event": "mission", "text": "Стан: NAVIGATING"}
+{"t": 18.200000000000003, "node": "planner", "event": "plan_ready", "text": "Шлях побудовано (new_goal): 5.39 м, 172.3 мс, розгорнуто 119 клітин"}
+{"t": 27.1, "node": "mission_manager", "event": "mission", "text": "Точку 1 досягнуто, відхилення 0.195 м"}
+{"t": 27.1, "node": "mission_manager", "event": "mission", "text": "Стан: HOLDING"}
+{"t": 30.1, "node": "mission_manager", "event": "mission", "text": "Точка 1: похибка після зупинки 0.085 м"}
+{"t": 30.1, "node": "mission_manager", "event": "mission", "text": "Стан: NAVIGATING"}
+{"t": 30.206000000000003, "node": "planner", "event": "plan_ready", "text": "Шлях побудовано (new_goal): 2.92 м, 74.0 мс, розгорнуто 55 клітин"}
+{"t": 34.300000000000004, "node": "mission_manager", "event": "mission", "text": "Аварійне завершення: немає актуальних даних: LiDAR"}
+{"t": 34.300000000000004, "node": "mission_manager", "event": "mission", "text": "Стан: LANDING"}
+{"t": 34.400000000000006, "node": "mission_manager", "event": "mission", "text": "Стан: WAITING_FOR_LANDING"}
+{"t": 40.800000000000004, "node": "mission_manager", "event": "mission", "text": "Посадку завершено, двигуни вимкнено"}
+{"t": 40.800000000000004, "node": "mission_manager", "event": "mission", "text": "Стан: FAILED"}

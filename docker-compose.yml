@@ -1,0 +1,20 @@
+services:
+  sim:
+    build: ./docker
+    image: uav-course
+    container_name: kursova_dronu
+    working_dir: /course/ros2_ws
+    init: true
+    gpus: all
+    environment:
+      DISPLAY: ":0"
+      LD_LIBRARY_PATH: /usr/lib/wsl/lib
+      GALLIUM_DRIVER: d3d12
+      MESA_D3D12_DEFAULT_ADAPTER_NAME: NVIDIA
+      SDF_PATH: /opt/ardu_ws/install/ardupilot_gazebo/share
+      GZ_SIM_RESOURCE_PATH: /opt/ardu_ws/install/ardupilot_gazebo/share
+    volumes:
+      - .:/course
+      - /run/desktop/mnt/host/wslg/.X11-unix:/tmp/.X11-unix
+      - /usr/lib/wsl:/usr/lib/wsl
+    command: sleep infinity

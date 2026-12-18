@@ -1,0 +1,40 @@
+{"t": 2.0, "node": "mission_manager", "event": "mission", "text": "Автопілот, сервіси, карта і TF доступні"}
+{"t": 2.0, "node": "mission_manager", "event": "mission", "text": "Стан: PREARM_CHECK"}
+{"t": 2.269, "node": "mission_manager", "event": "mission", "text": "PREARM_CHECK: відмова (Vehicle is Not Armable), повтор"}
+{"t": 4.303, "node": "mission_manager", "event": "mission", "text": "PREARM_CHECK: відмова (Vehicle is Not Armable), повтор"}
+{"t": 6.3020000000000005, "node": "mission_manager", "event": "mission", "text": "PREARM_CHECK: відмова (Vehicle is Not Armable), повтор"}
+{"t": 8.301, "node": "mission_manager", "event": "mission", "text": "PREARM_CHECK: відмова (Vehicle is Not Armable), повтор"}
+{"t": 10.301, "node": "mission_manager", "event": "mission", "text": "PREARM_CHECK: відмова (Vehicle is Not Armable), повтор"}
+{"t": 12.4, "node": "mission_manager", "event": "mission", "text": "Початкове положення: x=9.000, y=1.500"}
+{"t": 12.4, "node": "mission_manager", "event": "mission", "text": "Стан: SETTING_GUIDED"}
+{"t": 12.601, "node": "mission_manager", "event": "mission", "text": "Стан: ARMING"}
+{"t": 12.8, "node": "mission_manager", "event": "mission", "text": "Стан: TAKING_OFF"}
+{"t": 18.1, "node": "mission_manager", "event": "mission", "text": "Задану висоту набрано"}
+{"t": 18.1, "node": "mission_manager", "event": "mission", "text": "Стан: NAVIGATING"}
+{"t": 18.193, "node": "planner", "event": "plan_ready", "text": "Шлях побудовано (new_goal): 5.39 м, 149.3 мс, розгорнуто 119 клітин"}
+{"t": 27.1, "node": "mission_manager", "event": "mission", "text": "Точку 1 досягнуто, відхилення 0.192 м"}
+{"t": 27.1, "node": "mission_manager", "event": "mission", "text": "Стан: HOLDING"}
+{"t": 30.101000000000003, "node": "mission_manager", "event": "mission", "text": "Точка 1: похибка після зупинки 0.084 м"}
+{"t": 30.101000000000003, "node": "mission_manager", "event": "mission", "text": "Стан: NAVIGATING"}
+{"t": 30.184, "node": "planner", "event": "plan_ready", "text": "Шлях побудовано (new_goal): 2.93 м, 78.4 мс, розгорнуто 55 клітин"}
+{"t": 36.0, "node": "mission_manager", "event": "mission", "text": "Точку 2 досягнуто, відхилення 0.192 м"}
+{"t": 36.0, "node": "mission_manager", "event": "mission", "text": "Стан: HOLDING"}
+{"t": 39.0, "node": "mission_manager", "event": "mission", "text": "Точка 2: похибка після зупинки 0.086 м"}
+{"t": 39.0, "node": "mission_manager", "event": "mission", "text": "Стан: NAVIGATING"}
+{"t": 39.097, "node": "planner", "event": "plan_ready", "text": "Шлях побудовано (new_goal): 1.42 м, 70.3 мс, розгорнуто 128 клітин"}
+{"t": 43.300000000000004, "node": "mission_manager", "event": "mission", "text": "Точку 3 досягнуто, відхилення 0.193 м"}
+{"t": 43.300000000000004, "node": "mission_manager", "event": "mission", "text": "Стан: HOLDING"}
+{"t": 46.300000000000004, "node": "mission_manager", "event": "mission", "text": "Точка 3: похибка після зупинки 0.074 м"}
+{"t": 46.300000000000004, "node": "mission_manager", "event": "mission", "text": "Стан: NAVIGATING"}
+{"t": 46.393, "node": "planner", "event": "plan_ready", "text": "Шлях побудовано (new_goal): 2.55 м, 99.7 мс, розгорнуто 49 клітин"}
+{"t": 51.800000000000004, "node": "mission_manager", "event": "mission", "text": "Точку 4 досягнуто, відхилення 0.187 м"}
+{"t": 51.800000000000004, "node": "mission_manager", "event": "mission", "text": "Стан: HOLDING"}
+{"t": 54.800000000000004, "node": "mission_manager", "event": "mission", "text": "Точка 4: похибка після зупинки 0.071 м"}
+{"t": 54.800000000000004, "node": "mission_manager", "event": "mission", "text": "Стан: NAVIGATING"}
+{"t": 54.931000000000004, "node": "planner", "event": "plan_ready", "text": "Шлях побудовано (new_goal): 2.08 м, 149.5 мс, розгорнуто 39 клітин"}
+{"t": 59.905, "node": "mission_manager", "event": "mission", "text": "Точку 5 досягнуто, відхилення 0.184 м"}
+{"t": 59.905, "node": "mission_manager", "event": "mission", "text": "Стан: HOLDING"}
+{"t": 63.001000000000005, "node": "mission_manager", "event": "mission", "text": "Точка 5: похибка після зупинки 0.067 м"}
+{"t": 63.001000000000005, "node": "mission_manager", "event": "mission", "text": "Стан: LANDING"}
+{"t": 63.205000000000005, "node": "mission_manager", "event": "mission", "text": "Стан: WAITING_FOR_LANDING"}
+{"t": 69.5, "node": "mission_manager", "event": "mission", "text": "Посадку завершено, двигуни вимкнено"}

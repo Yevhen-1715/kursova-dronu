@@ -1,0 +1,3 @@
+obstacles:
+  - {name: static_box, x: 2.3, y: 0.8}
+  - {name: dynamic_box, x: 6.4, y: 0.8, goal: 1, travelled: 0.3}

@@ -1,0 +1,79 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "1. Запустити контейнер",
+      "type": "shell",
+      "command": "docker compose up -d",
+      "problemMatcher": []
+    },
+    {
+      "label": "2. Зібрати пакет",
+      "type": "shell",
+      "command": "docker compose exec sim bash /course/scripts/build.sh",
+      "problemMatcher": []
+    },
+    {
+      "label": "3. Модульні тести",
+      "type": "shell",
+      "command": "docker compose exec sim bash /course/scripts/test.sh",
+      "problemMatcher": []
+    },
+    {
+      "label": "Політ 1: без перешкод",
+      "type": "shell",
+      "command": "docker compose exec -e GUI=true sim bash /course/scripts/fly.sh flight1 scenario:=none",
+      "problemMatcher": []
+    },
+    {
+      "label": "Політ 2: статична перешкода (динамічну додати вручну)",
+      "type": "shell",
+      "command": "docker compose exec -e GUI=true sim bash /course/scripts/fly.sh flight2 scenario:=static",
+      "problemMatcher": []
+    },
+    {
+      "label": "Політ 2 (запасний): обидві перешкоди автоматично",
+      "type": "shell",
+      "command": "docker compose exec -e GUI=true sim bash /course/scripts/fly.sh flight2_auto scenario:=both",
+      "problemMatcher": []
+    },
+    {
+      "label": "RViz: карта і шлях",
+      "type": "shell",
+      "command": "docker compose exec sim bash -ic \"rviz2 -d src/uav_mission/config/mission.rviz --ros-args -p use_sim_time:=true\"",
+      "problemMatcher": []
+    },
+    {
+      "label": "Динамічна перешкода вручну (x y)",
+      "type": "shell",
+      "command": "docker compose exec sim bash -ic \"source install/setup.bash && ros2 run uav_mission spawn_obstacle ${input:x} ${input:y}\"",
+      "problemMatcher": []
+    },
+    {
+      "label": "Зупинити симуляцію",
+      "type": "shell",
+      "command": "docker compose exec sim bash /course/scripts/stop.sh",
+      "problemMatcher": []
+    },
+    {
+      "label": "Зупинити контейнер",
+      "type": "shell",
+      "command": "docker compose down",
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    {
+      "id": "x",
+      "type": "promptString",
+      "description": "X у світі Gazebo, м",
+      "default": "6.4"
+    },
+    {
+      "id": "y",
+      "type": "promptString",
+      "description": "Y у світі Gazebo, м",
+      "default": "0.8"
+    }
+  ]
+}
